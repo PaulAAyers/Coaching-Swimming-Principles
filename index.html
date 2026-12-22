@@ -560,14 +560,14 @@ body { background:var(--reading-bg); color:var(--reading-fg); }
 main, .course-footer { background:var(--reading-bg); color:var(--reading-fg); }
 main, .course-footer, .course-header { text-align:start; }
 main .course-section p, main .course-section ul, main .course-section ol,
-main .practicum-block, .course-footer p, .reading-preferences {
+main .practicum-block, .course-footer p {
   max-inline-size:min(65ch, 100%);
   overflow-wrap:anywhere;
 }
-main .course-section p, main .course-section li, .course-footer p, .reading-preferences p {
+main .course-section p, main .course-section li, .course-footer p {
   line-height:var(--course-leading, 1.6);
 }
-main .course-section p, .course-footer p, .reading-preferences p {
+main .course-section p, .course-footer p {
   margin-block-end:var(--course-paragraph-space, 1em);
 }
 /* Preserve space for wrapped, enlarged, and user-spaced disclosure text. */
@@ -614,27 +614,6 @@ li > a.resource-download {
 .course-breadcrumb-nav .breadcrumb-home, .breadcrumb-picker > summary {
   min-height:44px; min-width:44px; max-inline-size:100%; overflow-wrap:anywhere;
 }
-.reading-preferences {
-  margin:0 0 2rem; border:1px solid currentColor; border-radius:6px; padding:.65rem .9rem;
-  background:var(--reading-bg); color:var(--reading-fg); font-size:1rem;
-}
-.reading-preferences > summary {
-  cursor:pointer; min-height:44px; min-width:44px; padding:.55em .2em; font-weight:700;
-  overflow-wrap:anywhere;
-}
-.reading-preferences p { max-inline-size:65ch; }
-.preference-controls { display:flex; align-items:flex-start; flex-wrap:wrap; gap:1rem; }
-.preference-control { flex:1 1 13rem; min-width:0; max-width:100%; }
-.preference-control label { display:block; font-weight:700; }
-.preference-control select, #reading-reset {
-  font:inherit; line-height:1.5; color:var(--reading-fg); background:var(--reading-bg);
-  border:2px solid currentColor; border-radius:4px; min-height:44px; min-width:44px;
-  max-inline-size:100%; padding:.35em .55em;
-}
-.preference-control select { width:100%; }
-#reading-reset { white-space:normal; overflow-wrap:anywhere; cursor:pointer; text-align:start; }
-#reading-reset:hover { text-decoration:underline; }
-.reading-abbreviations { margin-block-start:.8em; }
 @media(max-width:760px) {
   .course-breadcrumb-nav { font-size:1rem; }
   .breadcrumb-trail > li { font-size:1rem; }
@@ -657,28 +636,7 @@ li > a.resource-download {
   header:focus { outline-color:Highlight; }
   .skip-link:focus { outline-color:Highlight; }
 }
-</style></head><body><a class="skip-link" href="#main-content">Skip to course materials</a><header class="course-header" id="course-top" tabindex="-1"><h1>Coaching Swimming Principles</h1><p class="subtitle">Course Materials</p></header><nav aria-label="Course section navigation" class="course-breadcrumb-nav"><ol class="breadcrumb-trail"><li><a class="breadcrumb-home" href="#course-top" aria-label="Course Materials — return to top">Course Materials</a></li><li class="breadcrumb-separator" aria-hidden="true">›</li><li class="breadcrumb-picker-item"><details class="breadcrumb-picker" id="jump-to-section"><summary><span class="visually-hidden">Choose course section. Current section: </span><span id="breadcrumb-current-section">Teaching Sport Skills</span><span class="breadcrumb-caret" aria-hidden="true">▾</span></summary><div class="breadcrumb-panel"><ul class="breadcrumb-links"><li><a href="#part-1">Teaching Sport Skills</a></li><li><a href="#part-2">Evaluating Technical and Tactical Skills</a></li><li><a href="#part-3">Coaching Stroke Technique</a></li><li><a href="#part-4">Dolphin or Butterfly Kick</a></li><li><a href="#part-5">Crawl Stroke</a></li><li><a href="#part-6">Backstroke</a></li><li><a href="#part-7">Breaststroke</a></li><li><a href="#part-8">Butterfly</a></li><li><a href="#part-9">Season Plans</a></li><li><a href="#part-10">Practice Plans</a></li><li><a href="#part-11">Before the Competition</a></li><li><a href="#part-12">During and After the Competition</a></li><li><a href="#part-13">Practicum Exercises</a></li></ul></div></details></li></ol></nav><main id="main-content" tabindex="-1"><details class="reading-preferences" id="reading-preferences">
-<summary>Reading preferences and abbreviations</summary>
-<div id="reading-controls" hidden>
-<p>Adjust the appearance of the course materials. Changes apply to this page only.</p>
-<div class="preference-controls">
-<div class="preference-control"><label for="reading-colors">Text and background colors</label>
-<select id="reading-colors">
-<option value="system">System preference</option>
-<option value="white">Charcoal on white</option>
-<option value="cream">Black on cream</option>
-<option value="black">White on black</option>
-<option value="navy">Pale yellow on dark navy</option>
-<option value="blue">Black on pale blue</option>
-</select></div>
-<div class="preference-control"><label for="reading-size">Text size</label>
-<select id="reading-size"><option value="100">100%</option><option value="125">125%</option><option value="150">150%</option><option value="200">200%</option></select></div>
-<div class="preference-control"><label for="reading-spacing">Line and paragraph spacing</label>
-<select id="reading-spacing"><option value="standard">Standard</option><option value="expanded">Expanded</option></select></div>
-<button type="button" id="reading-reset">Reset reading preferences</button>
-</div></div>
-<p class="reading-abbreviations"><strong>Reading abbreviations:</strong> pp. = pages; PDF = Portable Document Format; USA = United States of America.</p>
-</details><section class="course-section" aria-labelledby="part-1"><h2 class="page-title" id="part-1" tabindex="-1">Teaching Sport Skills</h2>
+</style></head><body><a class="skip-link" href="#main-content">Skip to course materials</a><header class="course-header" id="course-top" tabindex="-1"><h1>Coaching Swimming Principles</h1><p class="subtitle">Course Materials</p></header><nav aria-label="Course section navigation" class="course-breadcrumb-nav"><ol class="breadcrumb-trail"><li><a class="breadcrumb-home" href="#course-top" aria-label="Course Materials — return to top">Course Materials</a></li><li class="breadcrumb-separator" aria-hidden="true">›</li><li class="breadcrumb-picker-item"><details class="breadcrumb-picker" id="jump-to-section"><summary><span class="visually-hidden">Choose course section. Current section: </span><span id="breadcrumb-current-section">Teaching Sport Skills</span><span class="breadcrumb-caret" aria-hidden="true">▾</span></summary><div class="breadcrumb-panel"><ul class="breadcrumb-links"><li><a href="#part-1">Teaching Sport Skills</a></li><li><a href="#part-2">Evaluating Technical and Tactical Skills</a></li><li><a href="#part-3">Coaching Stroke Technique</a></li><li><a href="#part-4">Dolphin or Butterfly Kick</a></li><li><a href="#part-5">Crawl Stroke</a></li><li><a href="#part-6">Backstroke</a></li><li><a href="#part-7">Breaststroke</a></li><li><a href="#part-8">Butterfly</a></li><li><a href="#part-9">Season Plans</a></li><li><a href="#part-10">Practice Plans</a></li><li><a href="#part-11">Before the Competition</a></li><li><a href="#part-12">During and After the Competition</a></li><li><a href="#part-13">Practicum Exercises</a></li></ul></div></details></li></ol></nav><main id="main-content" tabindex="-1"><section class="course-section" aria-labelledby="part-1"><h2 class="page-title" id="part-1" tabindex="-1">Teaching Sport Skills</h2>
 <section class="reading-block optional-reading"><h3 id="reading-1">Optional Reading</h3>
 <p>We recommend that you review chapter 9, The Games Approach (pp. 135-147), in the book <cite>Successful Coaching, Fifth Edition.</cite></p>
 </section><h3 class="objectives-heading">Learning Objectives</h3>
@@ -1120,47 +1078,4 @@ to have a season summary and evaluation on file in the athletic office. Develop 
   sync();
 })();
 
-
-(() => {
-  'use strict';
-  const root = document.documentElement;
-  const controls = document.getElementById('reading-controls');
-  const color = document.getElementById('reading-colors');
-  const size = document.getElementById('reading-size');
-  const spacing = document.getElementById('reading-spacing');
-  const reset = document.getElementById('reading-reset');
-  const palettes = {
-    white:['#ffffff','#282828'],
-    cream:['#fff4da','#000000'],
-    black:['#000000','#ffffff'],
-    navy:['#101c30','#fff4bc'],
-    blue:['#e8f4ff','#000000']
-  };
-  function apply() {
-    const pair = palettes[color.value];
-    if (pair) {
-      root.style.setProperty('color-scheme', ['black','navy'].includes(color.value)?'dark':'light');
-      root.style.setProperty('--reading-bg',pair[0]);
-      root.style.setProperty('--reading-fg',pair[1]);
-      root.style.setProperty('--reading-link',pair[1]);
-      root.style.setProperty('--reading-focus',pair[1]);
-    } else {
-      ['color-scheme','--reading-bg','--reading-fg','--reading-link','--reading-focus'].forEach(p=>root.style.removeProperty(p));
-    }
-    root.style.setProperty('--course-text-size',size.value+'%');
-    root.style.setProperty('--course-leading',spacing.value==='expanded'?'1.8':'1.6');
-    root.style.setProperty('--course-paragraph-space',spacing.value==='expanded'?'2.7em':'1em');
-    // Schedule sticky-bar height remeasurement after font/spacing changes.
-    window.dispatchEvent(new Event('resize'));
-    requestAnimationFrame(() => {
-      const target = document.activeElement;
-      if (target && target.closest && target.closest('.reading-preferences')) {
-        target.scrollIntoView({block:'nearest',inline:'nearest',behavior:'auto'});
-      }
-    });
-  }
-  [color,size,spacing].forEach(el=>el.addEventListener('change',apply));
-  reset.addEventListener('click',()=>{color.value='system';size.value='100';spacing.value='standard';apply();});
-  controls.hidden=false;
-})();
 </script></body></html>
